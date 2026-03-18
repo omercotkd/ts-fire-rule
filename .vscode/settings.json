@@ -1,0 +1,6 @@
+{
+    "typescript.tsdoc.customTags": [
+        "write",
+        "path"
+    ]
+}
